@@ -8,7 +8,7 @@
 
 <meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
 <title>Quản lý yêu cầu SC - BD</title>
 <style>
 :root{--bg:#eaf0fa;--card:#fff;--tx:#0f1b2d;--mu:#5a6b85;--bd:#dde5f2;--pri:#0a66e8;--pri2:#1fa2ff;--on:#fff;--ok:#12a150;--warn:#d97706;--bad:#e5262f;--info:#0a66e8;--row:#f3f7fd;--fill:#e3ebf8;--sh:0 1px 2px rgba(15,40,90,.08),0 6px 18px rgba(15,40,90,.08);--grad:linear-gradient(135deg,#0a66e8,#1fa2ff)}
@@ -326,10 +326,11 @@ html[data-theme=light] .usr button.b{background:rgba(255,255,255,.1)!important;c
 .lglogo{display:block;width:min(250px,68vw);height:auto;margin:0 auto 20px;filter:drop-shadow(0 8px 26px rgba(0,0,0,.45))}
 .lgc{width:min(420px,100%);background:linear-gradient(180deg,rgba(13,44,58,.88),rgba(6,29,41,.92));border:1px solid rgba(224,176,64,.24);border-radius:16px;box-shadow:0 26px 64px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.05);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);overflow:hidden}
 .lgc:before{content:"";display:block;height:3px;background:linear-gradient(90deg,transparent,#e0b040 28%,#f3d27a 50%,#e0b040 72%,transparent)}
-.lgc .lghd{padding:22px 26px 2px;text-align:center}
-.lgc .lgeb{font:600 .68rem var(--font,Inter,"Segoe UI",sans-serif);letter-spacing:.2em;text-transform:uppercase;color:#8fb3c2}
-.lgc .lgt{display:block;margin:9px 0 7px;text-wrap:balance;font:700 1.62rem/1.18 var(--serif,"Cormorant Garamond",Georgia,serif);color:#ebc459;text-shadow:0 2px 14px rgba(224,176,64,.18);white-space:normal}
-.lgc .lgs2{font-size:.86rem;color:#a9c6d2;line-height:1.45;margin:0}
+.lgc .lghd{padding:24px 26px 2px;text-align:left}
+.lgc .lgeb{font:600 .68rem var(--font,Inter,"Segoe UI",sans-serif);letter-spacing:.18em;text-transform:uppercase;color:#6cc6d2}
+.lgc .lgt{display:block;margin:8px 0 0;font:700 1.4rem/1.25 var(--font,Inter,"Segoe UI",sans-serif);letter-spacing:-.015em;color:#fff;text-wrap:balance;white-space:normal}
+.lgc .lgt:after{content:"";display:block;width:40px;height:3px;border-radius:2px;background:#e0b040;margin:12px 0 11px}
+.lgc .lgs2{font-size:.86rem;color:#a9c6d2;line-height:1.5;margin:0}
 .lgc .lgbd{padding:18px 26px 4px}
 .lgc label{display:block;font-size:.8rem;font-weight:600;margin:14px 0 6px;color:#cfe3ea}.lgc label:first-child{margin-top:0}
 .lgc input{width:100%;box-sizing:border-box;background:#041720;border:1px solid rgba(255,255,255,.11);border-radius:10px;padding:12px 14px;color:#fff;font:inherit;font-size:.96rem;outline:0}
@@ -365,7 +366,7 @@ body{font-family:var(--font);font-variant-numeric:tabular-nums;color:var(--tx);b
 .usr select{background:rgba(255,255,255,.08);color:#e8f2f6;border:1px solid rgba(255,255,255,.16);padding:9px 12px}
 .crumb{font:600 .68rem var(--font);letter-spacing:.18em;text-transform:uppercase;color:var(--mu)}
 .top{border-bottom:1px solid var(--bd)}
-.top h2{font:700 1.95rem/1.15 var(--serif);letter-spacing:.005em;color:var(--tx)}
+.top h2{font:700 1.75rem/1.2 var(--font);letter-spacing:-.015em;color:var(--tx)}
 .top h2:before{background:var(--gold);width:4px;border-radius:2px}
 .stamp{font:500 .8rem var(--font);color:var(--mu)}
 h3,.panel h3{font:700 .98rem var(--font);text-transform:none;letter-spacing:0;color:var(--tx)}
@@ -550,7 +551,7 @@ function getGuest(){try{return sessionStorage.getItem('guest')==='1'}catch(e){re
 function showLogin(msg){
   try{closeDlg()}catch(e){}S.boot=null;var m=lgMeta(),el=$('#lgscr');if(!el){el=document.createElement('div');el.id='lgscr';el.className='lgs';document.body.appendChild(el)}
   var lg=$('.brand img'),org=String(m.org||'').split('|')[0].trim();
-  el.innerHTML='<svg class="lgbg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M-60 780C380 560 900 650 1700 300" fill="none" stroke="#e0b040" stroke-opacity=".26" stroke-width="1.4"/><path d="M-60 850C520 700 1020 770 1700 520" fill="none" stroke="#6cc6d2" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="3 9"/><path d="M-60 700C300 500 760 560 1700 120" fill="none" stroke="#ffffff" stroke-opacity=".06" stroke-width="1"/></svg>'+
+  el.innerHTML='<svg class="lgbg" viewBox="0 0 1600 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><g fill="none" stroke="#6cc6d2"><circle cx="1480" cy="860" r="200" stroke-opacity=".16"/><circle cx="1480" cy="860" r="340" stroke-opacity=".12"/><circle cx="1480" cy="860" r="480" stroke-opacity=".09"/><circle cx="1480" cy="860" r="620" stroke-opacity=".06"/></g><circle cx="1280" cy="760" r="4" fill="#e0b040" fill-opacity=".7"/><circle cx="1140" cy="610" r="3" fill="#6cc6d2" fill-opacity=".6"/><circle cx="1360" cy="430" r="3" fill="#e0b040" fill-opacity=".45"/></svg>'+
    '<div class="lgl">'+langSel('lglang')+'</div>'+
    (lg?'<img class="lglogo" alt="VAECO" src="'+lg.src+'">':'')+
    '<div class="lgc"><div class="lghd"><div class="lgeb">'+esc(org||'HAN BASE – TECHNICAL DIVISION')+'</div><h1 class="lgt">Quản lý sửa chữa – bảo dưỡng</h1><p class="lgs2">Tiếp nhận và theo dõi yêu cầu sửa chữa trang thiết bị</p></div>'+
